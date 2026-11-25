@@ -23,6 +23,8 @@ import sys
 
 import yaml
 
+import utils.transport
+import utils.session
 # Keys that must only ever appear in a Secret. Kept in sync with the `secret:`
 # blocks in charts/swiftremit/values*.yaml.
 SECRET_KEYS = {
